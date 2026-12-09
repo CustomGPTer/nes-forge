@@ -1,14 +1,11 @@
-## NES Forge 1.0.8
+## NES Forge 1.0.9
 
-The first release on torusapps.com.
+A new opening screen.
 
-A private NES and Famicom emulator for Android, with play on two phones over Wi-Fi or Bluetooth.
+- Rebuilt opening screen: the emblem, name and tagline now sit exactly in the centre of every screen
+- New 2-second opening animation: a CRT power-on, the controller springs in with a glow and sheen, pixel embers rise and the name lands letter by letter
+- Nothing else changed; saves, backups and rooms carry over from 1.0.8
 
-- Plays your own NES and Famicom cartridges and Famicom Disk System disks
-- Save states, rewind, picture settings and Controller Studio
-- Two phones over Wi-Fi, a hotspot or Bluetooth, with no server
-- No accounts, no adverts, no tracking
-
-The matching GPL source code is attached as NESForge-1.0.8-source.zip.
+The matching GPL source code is attached as NESForge-1.0.9-source.zip.
 
 Download NESForge.apk below, or from https://torusapps.com/nes-forge/
