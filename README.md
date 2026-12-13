@@ -12,10 +12,26 @@
 
 NES Forge plays your own NES and Famicom cartridges and Famicom Disk System disks, with save states, rewind, picture settings and Controller Studio, plus two-player games across two phones over Wi-Fi or Bluetooth. No adverts, no account and no tracking.
 
-- Plays your own NES and Famicom cartridges and Famicom Disk System disks
-- Save states, rewind, picture settings and Controller Studio
-- Two phones over Wi-Fi, a hotspot or Bluetooth, with no server
-- No accounts, no adverts, no tracking
+### Playing
+
+- **Accurate core:** Built on MesenCE, one of the most accurate NES emulators.
+- **NES, Famicom and disks:** Cartridges and Famicom Disk System disks, with your own FDS BIOS for disk games.
+- **Save states and rewind:** Save anywhere, and wind back a mistake when rewind is on.
+- **Picture settings:** Filters and scaling to suit your screen.
+
+### Two phones
+
+- **Wi-Fi or hotspot:** Both phones on the same network, joined by QR code or room code.
+- **Bluetooth:** Pair the phones in Android's settings and play without Wi-Fi.
+- **Guest controller:** Use the second phone as Player 2's controller.
+- **Private connection:** Inputs travel directly between the phones over an encrypted link.
+
+### Your saves
+
+- **Kept on your phone:** Cartridge saves are stored privately and included in backups you choose to make.
+- **Backups you control:** Merge or replace from a backup file, with a recovery copy kept first.
+- **Controller Studio:** Move and resize every on-screen button.
+- **No cloud:** Android cloud backup is switched off for its data.
 
 > **Please read before you download:** Playing copies of games you have no right to copy can break copyright law. [What the law says](https://torusapps.com/law/#nes-forge).
 
